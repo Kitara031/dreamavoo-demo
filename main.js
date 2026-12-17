@@ -10,7 +10,7 @@
   const setMenu = (open) => {
     bar.classList.toggle('menu-open', open);
     btn.setAttribute('aria-expanded', String(open));
-    btn.textContent = open ? 'Close' : 'Menu';
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     document.documentElement.style.overflow = open ? 'hidden' : '';
   };
   btn.addEventListener('click', () => setMenu(!bar.classList.contains('menu-open')));
